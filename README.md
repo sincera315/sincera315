@@ -80,14 +80,6 @@ Educational game for children using AI-based shape detection, with real-time gam
 <img src="https://img.shields.io/badge/-n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n">
 <img src="https://img.shields.io/badge/-Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
 
----
-
-### Leadership
-
-**Co-lead, Creatives — FAST Quran and Sunnah Society (FQSS):** led graphics, social media, content, photography and videography for the executive body, including Deenfest, one of FAST's largest annual events.
-
----
-
 <p align="center">
   <i>📫 mahnoormehmood840@gmail.com</i>
 </p>
