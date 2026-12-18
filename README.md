@@ -24,13 +24,10 @@
 
 ### Featured Projects
 
-**[AudioGuard](https://github.com/sincera315/AudioGuard-)** — Forensic audio deepfake detection
-AASIST3 + XLS-R 300M (Wav2Vec2) detector with Grad-CAM explainability that highlights manipulated acoustic regions for forensic reporting.
+**[AudioGuard](https://github.com/sincera315/AudioGuard-)** — Forensic audio deepfake detector built around AASIST3 and XLS-R 300M (Wav2Vec2), with Grad-CAM heatmaps that show which acoustic regions drove each decision, for forensic-style reporting.
 `Python` `PyTorch` `Wav2Vec2` `Grad-CAM`
-<!-- ADD: dataset + EER/accuracy, e.g. "X% EER on <dataset>" -->
 
-**[Story2Audio Microservice](https://github.com/sincera315/Pretrained_Story_to_Audio_Model_Integration_CPU-GPU)** — Text-to-audio inference service
-Dockerized gRPC microservice for text-to-audio generation with Suno TTS, with CPU and GPU paths, tested end to end in Postman. GitHub Actions CI/CD cut release time from ~20 min to under 4 min.
+**[Story2Audio Microservice](https://github.com/sincera315/Pretrained_Story_to_Audio_Model_Integration_CPU-GPU)** — Dockerized gRPC text-to-audio microservice using Suno TTS, with CPU and GPU inference paths, a GitHub Actions CI/CD pipeline, and a Postman collection for testing the endpoints.
 `Python` `gRPC` `Docker` `GitHub Actions` `Postman`
 
 **[Agentic Flight Booking System](https://github.com/sincera315/Assignment3_Agentic_AI_N8N)** — Autonomous booking agent
